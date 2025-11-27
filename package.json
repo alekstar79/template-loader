@@ -1,6 +1,6 @@
 {
   "name": "@alekstar79/template-loader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Universal template loading system with caching, metrics and multi-strategy support",
   "author": "Aleksey Tarasenko <alekstar79@yandex.ru>",
   "license": "MIT",

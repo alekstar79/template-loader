@@ -5,6 +5,13 @@ import { TemplateCache } from './TemplateCache'
 /**
  * Main Template Loader class with multi-strategy support
  * Features: automatic strategy selection, caching, metrics, retry mechanism
+ *
+ * Features:
+ * - Automatic strategy selection based on the environment
+ * - Built-in support for dev and prod modes
+ * - Failover mechanism (if the main strategy fails)
+ * - Built-in ServiceWorker support for caching
+ * - Telemetry and logging
  */
 export class TemplateLoader {
   private cache: TemplateCache
